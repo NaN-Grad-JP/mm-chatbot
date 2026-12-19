@@ -20,7 +20,7 @@ def chat():
         return jsonify({"reply": answer(message)})
     except Exception as e:
         print("Error:", e)
-        return jsonify({"reply": "DEBUG: " + str(e)[:300]})
+        return jsonify({"reply": "Sorry, something went wrong. Please try again."})
 
 if __name__ == "__main__":
     app.run(port=5000)
