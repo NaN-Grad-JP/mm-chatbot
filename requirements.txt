@@ -1,0 +1,8 @@
+flask
+flask-cors
+gunicorn
+fastembed
+numpy
+rank-bm25
+openai
+python-dotenv
