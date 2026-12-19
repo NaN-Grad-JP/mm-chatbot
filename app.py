@@ -18,9 +18,9 @@ def chat():
         return jsonify({"reply": "Question is too long. Please shorten it."})
     try:
         return jsonify({"reply": answer(message)})
-    except Exception as e:
+        except Exception as e:
         print("Error:", e)
-        return jsonify({"reply": "Sorry, something went wrong. Please try again."})
+        return jsonify({"reply": "DEBUG: " + str(e)[:300]})
 
 if __name__ == "__main__":
     app.run(port=5000)
